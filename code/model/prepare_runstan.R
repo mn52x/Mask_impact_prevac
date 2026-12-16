@@ -125,7 +125,7 @@ mask4059 <- as.numeric(data$mask_age_40_59)
 mask60 <- as.numeric(data$mask_age_60over)
 
 #  exp(-λ * ·) for each elements
-mask_w <- cbind(mask_00_19, mask_20_39, mask_40_59, mask_60over)   # T×4
+mask_w <- cbind(mask0019, mask2039, mask4059, mask60)   # T×4
 
 mask_sus <- exp(-lambda_1 * mask_w)  # T×4
 mask_inf <- exp(-lambda_2 * mask_w)  # T×4
