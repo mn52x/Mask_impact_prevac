@@ -96,9 +96,10 @@ A <- matrix(
     0.11, 0.22, 0.28, 0.50), 
   nrow = 4, ncol = 4, byrow = TRUE
 )
-eig_vals <- eigen(A %*% t(A))$values  
-max_eig <- max(Re(eig_vals))
-A_norm <- A/max_eig　#normalize
+eig_vals <- eigen(A)$values
+max_eig <- max(eig_vals)
+A_norm <- A/max_eig
+
 
 #step for every 28 days
 #  data$date is Date 
